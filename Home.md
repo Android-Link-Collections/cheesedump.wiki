@@ -9,7 +9,7 @@
 
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|7 Nov|AOSP|Roberto|[Download 5](https://mega.nz/file/jIFiQIib#3FzLA3u39F4tGkuU7BmmZhmVD1O26DMwtEYm2ahUP1c) [Download 5t](https://mega.nz/file/mMEizbQT#hF91WpyoncPw_Kz5hmPPrVMWrPYiJVH021oXtzA2bdE)|Nov 2022|
+|11 Nov|AOSP|Roberto|[Download 5](https://androidfilehost.com/?w=files&flid=335703) [Download 5t](https://androidfilehost.com/?w=files&flid=335704)|Nov 2022|
 
 
 ### Official Android 12.1
