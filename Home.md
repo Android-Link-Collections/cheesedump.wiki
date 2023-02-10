@@ -17,7 +17,7 @@
 
 |Updated|Image|Maintainer|Links|Security|
 |:-:|:-:|:-:|:-:|:-:|
-|23 Nov|Lineage OS|Trautamaki|[Download 5](https://download.lineageos.org/cheeseburger) [Download 5t](https://download.lineageos.org/dumpling)|Nov 2022|
+|23 Nov|Lineage OS [EOL]|Trautamaki|[Download 5](https://download.lineageos.org/cheeseburger) [Download 5t](https://download.lineageos.org/dumpling)|Nov 2022|
 |14 Nov|LMO Droid 3.3|Wolf|[Download 5](https://get.libremobileos.com/cheeseburger) [Download 5t](https://get.libremobileos.com/dumpling) |Nov 2022|
 
 ### Unofficial Android 12.1
